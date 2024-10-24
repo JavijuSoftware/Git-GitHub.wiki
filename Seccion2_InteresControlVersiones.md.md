@@ -5,7 +5,7 @@ En esta sección aprenderás los conceptos clave sobre el control de versiones c
 ## Contenidos de la sección:
 
 1. [Introducción a los fundamentos de Git](./Seccion2_Introduccion.md)
-
+2. [¿Por qué nos interesa saber Git o un sistema de control de versiones?](./Seccion2_InteresControlVersiones.md)
 3. [Primeros comandos de Git](./Seccion2_PrimerosComandos.md)
 4. [Nuestro primer repositorio](./Seccion2_PrimerRepositorio.md)
 5. [Nota - CRLF](./Seccion2_CRLF.md)
